@@ -1,0 +1,4 @@
+ticket_id;company;priority;topic;status;created_at
+T-1001;Acme Logistics;High;OAuth setup;Open;5.02.2026
+T-1002;BlueCool HVAC;Medium;Billing question;Open;3.02.2026
+T-1003;Nordic Citrus Export;Low;Feature request;Closed;8.02.2026

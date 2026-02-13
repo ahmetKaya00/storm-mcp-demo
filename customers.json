@@ -1,0 +1,5 @@
+[
+  { "id": 1, "company": "Acme Logistics", "segment": "Logistics", "mrr_usd": 4200, "health": "At Risk", "last_contact": "2026-02-01", "notes": "Integration issues, needs follow-up." },
+  { "id": 2, "company": "Nordic Citrus Export", "segment": "Export", "mrr_usd": 7800, "health": "Good", "last_contact": "2026-02-10", "notes": "Interested in AI search for docs." },
+  { "id": 3, "company": "BlueCool HVAC", "segment": "Service", "mrr_usd": 2100, "health": "At Risk", "last_contact": "2026-01-18", "notes": "Payment delay, asked for discount." }
+]
